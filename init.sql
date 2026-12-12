@@ -1,0 +1,8 @@
+CREATE TABLE IF NOT EXISTS movies (
+    id SERIAL PRIMARY KEY,
+    title VARCHAR(255) NOT NULL,
+    director VARCHAR(255) NOT NULL,
+    year INTEGER NOT NULL,
+    rating NUMERIC(3,1) NOT NULL,
+    watched BOOLEAN NOT NULL DEFAULT FALSE
+    );
